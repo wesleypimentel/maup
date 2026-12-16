@@ -1,5 +1,7 @@
 # MAUP
 
+[Leia em português](README.pt-BR.md)
+
 **Managed Application Update Protocol**
 
 MAUP is a protocol for updating file-based web applications through managed packages: safe, traceable and reversible, without depending on FTP or direct server access.
