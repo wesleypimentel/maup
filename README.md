@@ -35,6 +35,9 @@ MAUP was created by Wesley Pimentel in August 2026 and evolved through real use:
 - `spec/MAUP-SPEC.md`: the protocol specification.
 - `docs/GETTING-STARTED.md`: human documentation, what it is, why it matters, and how to adopt it.
 - `docs/HISTORY.md`: origin, decisions, and evolution.
+- `docs/USE-CASES.md`: real update scenarios, from client systems to recovery.
+- `docs/IMPLEMENTATION.md`: how to implement MAUP in a system and deliver packages cleanly.
+- `docs/AI-PATCHES.md`: generating MAUP patches with AI, including a prompt skeleton.
 - `examples/`: package format examples.
 - `skills/maup-agent/SKILL.md`: a skill for AI agents to generate, validate, and apply MAUP packages.
 
