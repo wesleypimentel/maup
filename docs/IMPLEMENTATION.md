@@ -1,5 +1,7 @@
 # Implementing MAUP in a system
 
+[Leia em português](IMPLEMENTATION.pt-BR.md)
+
 ## Minimal implementation
 
 1. Declare the application identity and current version in a small metadata file the applier can read.
@@ -12,6 +14,18 @@
 8. Expose rollback: restore from the backup, return quarantined files, remove created files.
 
 ## How an update flows
+
+```mermaid
+flowchart LR
+    A[MAUP package<br/>base to target] --> B{Validate<br/>manifest, destinations,<br/>protected paths, hashes}
+    B -->|failed| C[Nothing changes<br/>error logged]
+    B -->|passed| D[Automatic backup<br/>of what will be affected]
+    D --> E[Declared deletions<br/>to quarantine]
+    E --> F[Apply files<br/>to declared destinations]
+    F --> G[Verify and log<br/>versions, files, backup]
+    G -->|broke| H[Rollback<br/>restore, return,<br/>remove created]
+    H --> G
+```
 
 The developer changes code, builds an incremental package from the current version to the next, and delivers one ZIP. The applier analyzes the package without executing application files, refuses anything outside the application root or inside protected paths, backs up, applies, and reports. The operator sees one controlled operation with a way back, instead of a folder of loose files and hope.
 

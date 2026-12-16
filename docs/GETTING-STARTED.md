@@ -1,5 +1,7 @@
 # Getting started with MAUP
 
+[Leia em português](GETTING-STARTED.pt-BR.md)
+
 ## What is MAUP?
 
 MAUP, Managed Application Update Protocol, is a protocol for updating web applications through managed packages. It was created for systems hosted where there is no structured deploy pipeline, where updating usually means uploading files by FTP and hoping.
@@ -27,6 +29,8 @@ Package, applier, and backup. Everything else, studio, repository, desktop appli
 4. Build the first incremental package with only the changed files, each declaring its destination, plus a manifest with base and target versions.
 5. Apply it through the applier. Confirm the backup was created before the files changed.
 6. Test rollback once, on purpose, before you need it in production.
+
+For the full adoption flow, bootstrapper, extraction, and progressive adoption, see [Adopting MAUP in an existing application](ADOPTION.md).
 
 ## Adopting MAUP in a new application
 

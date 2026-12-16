@@ -1,5 +1,7 @@
 # History and decisions
 
+[Leia em português](HISTORY.pt-BR.md)
+
 ## Origin, August 2026
 
 MAUP was created by Wesley Pimentel and first described on 21 August 2026, dictated as a method he had built: an outer ZIP containing two inner ZIPs, the engine and the files, instructions declaring the destination, automatic dated backup before overwriting, application through the browser, manual rollback, and a scope limited to files, never databases.

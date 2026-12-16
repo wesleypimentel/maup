@@ -2,6 +2,8 @@
 
 Version 1.0. Managed Application Update Protocol, created by Wesley Pimentel.
 
+[Leia em português](MAUP-SPEC.pt-BR.md)
+
 ## 1. Purpose
 
 MAUP defines how a file-based web application is updated through a managed package, with prior validation, automatic backup, recorded application, declared deletions, and rollback. It replaces manual file upload by FTP in environments without a structured deploy pipeline.

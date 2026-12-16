@@ -1,5 +1,7 @@
 # Example package structure
 
+[Leia em português](package-structure.pt-BR.md)
+
 ```text
 wes-maup-1.30.0-to-1.31.0.zip
   maup.json

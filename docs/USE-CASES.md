@@ -1,5 +1,7 @@
 # Use cases
 
+[Leia em português](USE-CASES.pt-BR.md)
+
 ## Updating a client system without FTP
 
 A custom PHP admin runs on shared hosting. The developer builds `leads-admin-maup-3.5.0-to-3.6.0.zip`, sends it to the client or drops it in the project folder, and the applier validates destinations, backs up the affected files with date and time, applies, and logs the transition. The client never opens an FTP client and never overwrites files by hand.

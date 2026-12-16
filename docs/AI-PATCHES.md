@@ -1,5 +1,7 @@
 # Generating MAUP patches with AI
 
+[Leia em português](AI-PATCHES.pt-BR.md)
+
 MAUP was shaped by a practical discovery: with a strict package protocol, even a conversational AI chat can produce production-ready updates, because the protocol carries the discipline the conversation cannot.
 
 ## The workflow
